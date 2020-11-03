@@ -1,2 +1,6 @@
-* [[Pied Piper のWikiへようこそ]]
-* [[ Docrun ]]
+* [Pied Piper のWikiへようこそ](https://github.com/jphacks/C_2002/wiki#pied-piper-%E3%81%AEwiki%E3%81%B8%E3%82%88%E3%81%86%E3%81%93%E3%81%9D)
+* [Docrun](https://github.com/jphacks/C_2002/wiki#docrun)
+  * [Docrun について](https://github.com/jphacks/C_2002/wiki#docrun-%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6)
+  * [Docrun のインストール方法](https://github.com/jphacks/C_2002/wiki#docrun-%E3%81%AE%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB%E6%96%B9%E6%B3%95)
+    * [Windows編](http://github.com/jphacks/C_2002/wiki#windows%E7%B7%A8)
+    * [MacOS編](https://github.com/jphacks/C_2002/wiki#macos%E7%B7%A8)
