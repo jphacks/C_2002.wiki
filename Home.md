@@ -1,5 +1,7 @@
 # **Pied Piper** のWikiへようこそ
 こちらは **JPHAKCS2020**の チーム **【 Pied Piper 】** のWikiです．
+![Frank Furt logo](images/Frank-Furt-logo.png)
+
 
 # **Frank Furt**
 ## **Frank Furt** について
